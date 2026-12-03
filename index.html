@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Group Website - Mental Health</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Quicksand',sans-serif}
+  body{background:#FFF6F8;color:#3A2A35}
+  /* NAVBAR */
+  nav{background:#5B2A86;padding:16px 20px;display:flex;justify-content:center;gap:25px;position:sticky;top:0;z-index:10}
+  nav a{color:white;text-decoration:none;font-weight:700;font-size:15px}
+  nav a:hover{color:#FFD1DC}
+  .dropdown{position:relative}
+  .dropdown-content{display:none;position:absolute;background:white;min-width:160px;border-radius:12px;overflow:hidden;box-shadow:0 10px 20px rgba(0,0,0,0.15);top:25px;left:-20px}
+  .dropdown-content a{color:#3A2A35;display:block;padding:12px 15px}
+  .dropdown-content a:hover{background:#FFE3EC;color:#5B2A86}
+  .dropdown:hover .dropdown-content{display:block}
+
+  /* HERO */
+  .hero{background:linear-gradient(180deg,#FFC0D3,#FFDDE8);text-align:center;padding:70px 20px 50px}
+  .pill{background:white;padding:8px 18px;border-radius:30px;font-size:13px;font-weight:700}
+  .hero h1{font-size:42px;line-height:1.1;margin:20px 0}
+  .hero h1 i{font-family:'Playfair Display',serif;color:#5B2A86}
+  .hero p{max-width:620px;margin:auto;color:#6B4A5E;font-size:16px;line-height:1.7}
+
+  .container{max-width:850px;margin:auto;padding:30px 20px}
+  .card{background:white;padding:30px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,0.06);margin-bottom:30px}
+  .card h2{text-align:center;font-size:26px;margin-bottom:12px;color:#5B2A86}
+  .card p{text-align:center;line-height:1.7;color:#6B4A5E}
+
+  /* FORM */
+  label{font-weight:700;display:block;margin:18px 0 6px;text-align:left}
+  input,textarea{width:100%;padding:13px 15px;border:2px solid #FFD1DC;border-radius:15px;outline:none;font-size:15px;background:#FFF9FA}
+  input:focus,textarea:focus{border-color:#5B2A86}
+  .btn-row{display:flex;gap:12px;margin-top:20px}
+  .btn{flex:1;padding:13px;border:none;border-radius:30px;font-weight:800;cursor:pointer;font-size:15px}
+  .btn-submit{background:#5B2A86;color:white}
+  .btn-reset{background:#FFD1DC;color:#3A2A35}
+
+  /* VIDEO / MUSIC */
+  .media-box{background:#EDE9FE;border-radius:25px;padding:20px;text-align:center}
+  video,audio{width:100%;border-radius:18px;margin-top:15px}
+  .quote-box{background:linear-gradient(135deg,#FFD1DC,#D8C6FF);padding:35px;border-radius:28px;text-align:center;line-height:1.8;font-size:16px}
+
+  /* CONTACT */
+  .contact{text-align:center;background:#5B2A86;color:white;padding:40px 20px;border-radius:28px}
+  .contact a{color:#FFD1DC}
+  footer{text-align:center;padding:25px;color:#9A7F8F;font-size:13px}
+  @media(max-width:600px){.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <div class="dropdown">
+    <a href="#gallery">Gallery ▾</a>
+    <div class="dropdown-content">
+      <a href="#video">Funny Video</a>
+      <a href="#music">Calming Music</a>
+      <a href="#message">Message For You</a>
+    </div>
+  </div>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <span class="pill">♡ welcome to our safe space ♡</span>
+  <h1>WELCOME TO<br><i>Mental Health</i><br>WEBSITE</h1>
+  <p>HELLO!! Here is the Mental Health Website. For you to express your feelings, problems and worries. This website can make you feel safe in ways that we can think of to comfort you even in your lowest day or toughest battles.</p>
+</section>
+
+<div class="container">
+
+  <!-- ABOUT / FORM -->
+  <div class="card" id="about">
+    <h2>Your Comfort Zone ♡</h2>
+    <p>Hello!! We are here to be your comfort zone. If you want to be heard, seen and understood — you can open up to us by filling up the form below and let us comfort you in the way you want.</p>
+
+    <h2 style="margin-top:30px">Fill-up here:</h2>
+    <form action="https://formsubmit.co/hanniebaihanniesapaludin@gmail.com" method="POST">
+      <label>Your feeling:</label>
+      <input type="text" id="feeling" placeholder="How's your feeling?" required>
+      <label>Your mood:</label>
+      <input type="text" id="mood" placeholder="What's your mood?" required>
+      <label>Your nickname:</label>
+      <input type="text" id="nickname" placeholder="Your nickname" required>
+      <div class="btn-row">
+        <button class="btn btn-submit" type="submit">Submit ♡</button>
+        <button class="btn btn-reset" type="reset">Reset</button>
+      </div>
+      <p id="formMsg" style="margin-top:15px;font-weight:700;color:#5B2A86"></p>
+    </form>
+  </div>
+
+  <!-- VIDEO -->
+  <div class="card" id="video">
+    <h2>"This video makes you laugh"</h2>
+    <p>We hope this video made your day and brought a smile to your face. This is one of our ways to comfort you :)</p>
+    <div class="media-box" style="margin-top:15px">
+      <!--VIDEO SECTION -->
+      <video controls src="fane.mp4"></video>
+      <p style="font-size:13px;margin-top:8px">
+    </div>
+  </div>
+
+  <!-- MUSIC -->
+  <div class="card" id="music">
+    <h2>"This music makes you feel safe"</h2>
+    <p>We hope that this music made you realize that you're not fighting alone in this battle.</p>
+    <div class="media-box" style="margin-top:15px">
+      <!--MUSIC SECTION -->
+      <audio controls src="my bebe.mp3"></audio>
+      <p style="font-size:13px;margin-top:8px">
+    </div>
+  </div>
+
+  <!-- MESSAGE -->
+  <div class="quote-box" id="message">
+    <b style="font-size:22px">A Message For You ♡</b>
+    <p style="margin-top:15px;color:#3A2A35">
+    If no one told you that you're doing better than you think — I'm here to remind you that. Some of our posts in social media are very happy, but we're all crying at night after faking our smile in front of many people. We're all carrying problems that we never told anyone.<br><br>
+    Some of us are tired — not just physically, but mentally and emotionally. And we are still doing our best. Just always remember that I'm so proud of you for trying to survive every challenge that you faced alone everyday. I'm proud of you for staying kind in this world that is full of unfairness. I'm also proud of you for still chasing your dreams, even when life made it hard to.<br><br>
+    Don't give up easily because your story is not over yet. Your best chapter in life might be the one you haven't lived yet. If you're struggling right now, you're not alone. We are all tired of trying and making some bad decisions and that's okay because we are all human. No one is perfect. Just breathe, rest if you need to, and remember — you know, you are loved.
+    </p>
+  </div>
+
+  <!-- FEEDBACK -->
+  <div class="card" style="margin-top:30px">
+    <form action="https://formsubmit.co/hanniebaihanniesapaludin@gmail.com" method="POST">
+    <h2>"Feedback Message"</h2>
+    <p>How's your day? Tell us what you felt after visiting our website.</p>
+    <form onsubmit="submitFeedback(event)">
+      <label>Feedback message:</label>
+      <textarea rows="4" placeholder="Your feedback message..." required></textarea>
+      <div class="btn-row">
+        <button class="btn btn-submit" type="submit">Submit</button>
+        <button class="btn btn-reset" type="reset">Reset</button>
+      </div>
+      <p id="feedbackMsg" style="margin-top:12px;font-weight:700;color:#5B2A86"></p>
+    </form>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact" id="contact">
+    <h2 style="font-size:30px">Contact Me</h2>
+    <p style="margin:15px 0">Email: hanniebaihanniesapaludin@gmail.com<br>Facebook: Bai Hannie</p>
+    <h2 style="margin-top:20px">THANK YOUUU<br>FOR GIVING US<br>A CHANCE TO<br>COMFORT YOU!!</h2>
+    <p style="margin-top:15px;font-size:13px;opacity:0.8">If you are in situation that you cant handle by your self, please contact us:) • You are not alone ♡</p>
+  </div>
+
+</div>
+
+<footer>Our Group Website © 2026 • Made with love for everyone fighting silent battles</footer>
+
+<script>
+  function submitForm(e){
+    e.preventDefault();
+    const name = document.getElementById("nickname").value;
+    const mood = document.getElementById("mood").value;
+    document.getElementById("formMsg").innerHTML = "Thank you, " + name + " ♡ We heard you. It's okay to feel " + mood + ". You are safe here.";
+  }
+  function submitFeedback(e){
+    e.preventDefault();
+    document.getElementById("feedbackMsg").innerHTML = "Thank you for your feedback! It means a lot to us ♡";
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
